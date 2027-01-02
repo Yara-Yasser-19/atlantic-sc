@@ -1,0 +1,13 @@
+{
+  "name": "Atlantic S.C.",
+  "short_name": "Atlantic S.C.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#061620",
+  "theme_color": "#061620",
+  "icons": [
+    { "src": "assets/crest.png", "sizes": "400x369", "type": "image/png", "purpose": "any" }
+  ]
+}
