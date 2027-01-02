@@ -3,10 +3,10 @@
 Mobile-first Arabic (RTL) web app for Atlantic S.C. / Atlantic Sports Investment: parent side (kids, sports, schedules, booking) and staff side (dashboard, members, renewals, payments, attendance, announcements, backup). One self-contained HTML file at runtime, no network calls, state in `localStorage` (`atlantic_sc_v2`).
 
 ## Files
-- `index.html` — app shell and screens. **Deliberately not in this repo** (see "Why index.html is missing").
+- `index.html` — app shell and screens. **Deliberately not in this repo** (see "Why index.html is missing"); it is in the delivery zip.
 - `styles.css` — all styling (deep navy / cyan, crest assets inlined at build time).
 - `app.js` — all logic: routing, state, members, renewals, payments, attendance, announcements, backup/restore.
-- `assets/crest.png`, `assets/crest_small.png` — crest and favicon.
+- `assets/crest.png`, `assets/crest_small.png` — crest and favicon. (In this GitHub copy the two PNGs sit at the repo root: the web uploader cannot create folders. The delivery zip keeps them under `assets/`, which is what `build.mjs` expects.)
 - `manifest.webmanifest` — PWA metadata.
 - `build.mjs` — inlines CSS, JS and both crests into `dist/index.html` (single file, ~178 KB).
 - `test.mjs` — parent-side click-through (puppeteer-core + /usr/bin/google-chrome).
